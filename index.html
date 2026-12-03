@@ -154,14 +154,6 @@
   .panel h2{font-family:var(--serif);font-weight:500;font-size:1.08rem;margin:22px 0 2px}
   .panel h2:first-of-type{margin-top:0}
   .panel h3{font-family:var(--serif);font-weight:500;font-size:1.08rem;margin:0 0 2px}
-  /* side projects are grouped by status; the group heading carries it, so entries don't repeat it */
-  .project-group{margin-top:34px}
-  .project-group:first-of-type{margin-top:0}
-  .project-group>h2{font-size:1.35rem;margin:0 0 14px}
-  .project-group{border-radius:8px;transition:background .3s,box-shadow .3s}
-  .project-group:focus{outline:none}
-  .project-group{scroll-margin-top:16px}
-  .project-group.flash{--tint:color-mix(in srgb,var(--accent) 12%,transparent);background:var(--tint);box-shadow:0 0 0 14px var(--tint)}
   .project+.project{border-top:1px solid var(--line);margin-top:20px;padding-top:20px}
   /* hobbies: one stacked list, heading above text like every other section */
   .hobby+.hobby{border-top:1px solid var(--line);margin-top:22px;padding-top:22px}
@@ -436,8 +428,6 @@
 
     <div class="view" data-view="projects" id="projects" tabindex="-1" role="region" aria-label="Side projects">
       <div class="panel-head"><h1>What I build for fun</h1></div>
-      <section class="project-group" id="proj-shipped" tabindex="-1" aria-label="Shipped">
-        <h2>Shipped</h2>
         <div class="project">
         <h3>Wingmark</h3>
         <p class="meta">Java · Spring Boot · Swift · iOS · Cloudflare R2 · MongoDB</p>
@@ -462,41 +452,6 @@
         <p>Parses text crochet patterns (repeats, increases, decreases, magic rings) into a stitch connectivity graph, then lays it out as a 2D or 3D visualization.</p>
         <div class="doc-links tight"><a href="https://stitch-grapher.onrender.com" target="_blank" rel="noopener"><svg class="live-icon"><use href="#live-mark"/></svg>stitch-grapher.onrender.com</a><a href="https://github.com/bilgesucakir/stitch-grapher" target="_blank" rel="noopener"><svg class="gh-icon"><use href="#gh-mark"/></svg>Code on GitHub</a></div>
         </div>
-      </section>
-      <section class="project-group" id="proj-in-progress" tabindex="-1" aria-label="In progress">
-        <h2>In progress</h2>
-
-        <div class="project">
-        <h3>veni-vidi-emi</h3>
-        <p class="meta">Java · Spring Boot · Vue</p>
-        <p>“I came, I saw, I bought”: a map-based aggregator pulling secondhand listings from 2nd hand marketplaces, plotted by area.</p>
-        <div class="doc-links tight"><a href="https://github.com/bilgesucakir/veni-vidi-emi" target="_blank" rel="noopener"><svg class="gh-icon"><use href="#gh-mark"/></svg>Code on GitHub</a></div>
-        </div>
-        <div class="project">
-        <h3>Shaker</h3>
-        <p class="meta">Java · Spring Boot · Vue · MongoDB</p>
-        <p>A cocktail app: recipes, guidelines, a personal diary, socializing and events</p>
-        <div class="doc-links tight"><a href="https://github.com/bilgesucakir/shaker" target="_blank" rel="noopener"><svg class="gh-icon"><use href="#gh-mark"/></svg>Code on GitHub</a></div>
-        </div>
-        <div class="project">
-        <h3>account-singularity</h3>
-        <p class="meta">TypeScript</p>
-        <p>The ultimate extension. One master identity for signing up everywhere else, backed by an encrypted vault.</p>
-        <div class="doc-links tight"><a href="https://github.com/bilgesucakir/account-singularity-extension" target="_blank" rel="noopener"><svg class="gh-icon"><use href="#gh-mark"/></svg>Code on GitHub</a></div>
-        </div>
-        <div class="project">
-        <h3>Jetlag Reset</h3>
-        <p class="meta">Java</p>
-        <p>Reads flight details from your calendar and builds a sleep, rest and meal-timing plan around the trip.</p>
-        <div class="doc-links tight"><a href="https://github.com/bilgesucakir/jetlag-reset" target="_blank" rel="noopener"><svg class="gh-icon"><use href="#gh-mark"/></svg>Code on GitHub</a></div>
-        </div>
-        <div class="project">
-        <h3>stitch-modeller</h3>
-        <p class="meta">Java</p>
-        <p>stitch-grapher's planned sequel: a comprehensive 3D modeller that takes the connectivity graph as input and renders the piece in three dimensions.</p>
-        <div class="doc-links tight"><a href="https://github.com/bilgesucakir/stitch-modeller" target="_blank" rel="noopener"><svg class="gh-icon"><use href="#gh-mark"/></svg>Code on GitHub</a></div>
-        </div>
-      </section>
     </div>
 
     <div class="view" data-view="tools" id="tools" tabindex="-1" role="region" aria-label="Tools">
@@ -505,10 +460,9 @@
       <div class="chips">
         <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/java/java-original.svg" width="18" height="18" loading="lazy" alt="">Java</span>
         <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/python/python-original.svg" width="18" height="18" loading="lazy" alt="">Python</span>
-        <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/c/c-original.svg" width="18" height="18" loading="lazy" alt="">C</span>
+        <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/swift/swift-original.svg" width="18" height="18" loading="lazy" alt="">Swift</span>
         <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/cplusplus/cplusplus-original.svg" width="18" height="18" loading="lazy" alt="">C++</span>
         <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/csharp/csharp-original.svg" width="18" height="18" loading="lazy" alt="">C#</span>
-        <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/dart/dart-original.svg" width="18" height="18" loading="lazy" alt="">Dart</span>
         <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/typescript/typescript-original.svg" width="18" height="18" loading="lazy" alt="">TypeScript</span>
         <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/javascript/javascript-original.svg" width="18" height="18" loading="lazy" alt="">JavaScript</span>
         <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/html5/html5-original.svg" width="18" height="18" loading="lazy" alt="">HTML</span>
@@ -525,7 +479,6 @@
         <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/dot-net/dot-net-original.svg" width="18" height="18" loading="lazy" alt="">.NET</span>
         <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/vuejs/vuejs-original.svg" width="18" height="18" loading="lazy" alt="">Vue.js</span>
         <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/angular/angular-original.svg" width="18" height="18" loading="lazy" alt="">Angular</span>
-        <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/flutter/flutter-original.svg" width="18" height="18" loading="lazy" alt="">Flutter</span>
         <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/nodejs/nodejs-original.svg" width="18" height="18" loading="lazy" alt="">Node.js</span>
       </div>
       <h2>Databases</h2>
@@ -533,6 +486,8 @@
         <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/mysql/mysql-original.svg" width="18" height="18" loading="lazy" alt="">MySQL</span>
         <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/postgresql/postgresql-original.svg" width="18" height="18" loading="lazy" alt="">PostgreSQL</span>
         <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/mongodb/mongodb-original.svg" width="18" height="18" loading="lazy" alt="">MongoDB</span>
+        <span class="chip"><img class="mono" src="https://cdn.jsdelivr.net/npm/simple-icons@16.33.0/icons/opensearch.svg" width="18" height="18" loading="lazy" alt="">OpenSearch</span>
+        <span class="chip"><img class="mono" src="https://cdn.jsdelivr.net/npm/simple-icons@16.33.0/icons/googlebigquery.svg" width="18" height="18" loading="lazy" alt="">BigQuery</span>
       </div>
       <h2>Tooling</h2>
       <div class="chips">
@@ -678,10 +633,7 @@
       {label:'Sabancı · Learning Assistant',anchor:'exp-learning-assistant'}
     ]},
     {id:'tools',label:'Tools'},
-    {id:'projects',label:'Side projects',children:[
-      {label:'Shipped',anchor:'proj-shipped'},
-      {label:'In progress',anchor:'proj-in-progress'}
-    ]},
+    {id:'projects',label:'Side projects'},
     {id:'volunteer',label:'Volunteer',children:[
       {label:'Make-A-Wish Türkiye',anchor:'vol-makeawish'},
       {label:'Civic Involvement',anchor:'vol-civic'}
