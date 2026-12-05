@@ -200,8 +200,10 @@
   .doc-links a[href="#"]::after{content:'(add link)';font-size:.78rem;opacity:.7}
   .doc-links.tight{margin-top:14px;margin-bottom:2px}
   /* side-project links: plain icon + text, no button chrome */
-  .doc-links.tight a{background:none;padding:0;border-radius:0;color:var(--ink)}
-  .doc-links.tight a:hover{background:none;color:var(--accent);transform:translateX(3px)}
+  .doc-links.tight a{background:none;padding:0;border-radius:0;color:var(--accent)}
+  .doc-links.tight a:hover{background:none;color:var(--accent);text-decoration:underline;transform:translateX(3px)}
+  /* on side projects the accent belongs to the links, so the tech line stays muted */
+  #projects .meta{color:var(--ink-soft)}
   .gh-icon{width:16px;height:16px;fill:currentColor;flex:0 0 auto}
   .live-icon{width:15px;height:15px;flex:0 0 auto;fill:currentColor}
   /* Kafka's mark is solid black — flip it white so it doesn't vanish on the dark theme */
