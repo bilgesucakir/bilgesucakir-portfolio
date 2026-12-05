@@ -68,7 +68,7 @@
   .skip-link{position:fixed;top:12px;left:12px;z-index:10;padding:8px 14px;border-radius:999px;font-size:.85rem;
     background:var(--accent);color:var(--on-accent);text-decoration:none;transform:translateY(-200%)}
   .store-badge{display:inline-block;line-height:0;border-radius:9px}
-  .store-badge svg{display:block;height:44px;width:auto}
+  .store-badge svg{display:block;height:36px;width:auto}
   .store-badge:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
   .store-badge-row{margin:10px 0 6px}
   .skip-link:focus-visible{transform:none;outline:2px solid var(--ink);outline-offset:2px}
@@ -185,6 +185,12 @@
   .chip:has(img){gap:8px;padding-left:9px}
   .chip img{flex:0 0 auto;width:18px;height:18px;object-fit:contain}
   .chip img.flag{width:21px;height:14px;object-fit:cover;border-radius:2px;border:1px solid var(--line)}
+  #projects .chips,#graduation-project .chips,#tools .chips{gap:7px;margin-top:8px}
+  /* same measure as .panel p, so chip rows never run past the text above or below them */
+  #projects .chips,#graduation-project .chips{font-size:.97rem;max-width:56ch}
+  #projects .chip,#graduation-project .chip,#tools .chip{font-size:.74rem;padding:3px 9px;border-radius:7px}
+  #projects .chip:has(img),#graduation-project .chip:has(img),#tools .chip:has(img){gap:6px;padding-left:7px}
+  #projects .chip img,#graduation-project .chip img,#tools .chip img{width:14px;height:14px}
   /* Links are controls: solid buttons, so they can't be mistaken for the flat tags above. */
   .doc-links{display:flex;flex-wrap:wrap;gap:11px;margin-top:30px}
   .doc-links a{display:inline-flex;align-items:center;gap:7px;font-size:.88rem;padding:7px 13px;border-radius:999px;
@@ -204,6 +210,7 @@
   .doc-links.tight a:hover{background:none;color:var(--accent);text-decoration:underline;transform:translateX(3px)}
   /* on side projects the accent belongs to the links, so the tech line stays muted */
   #projects .meta{color:var(--ink-soft)}
+  #projects h3{font-size:1.35rem;margin-bottom:4px}
   .gh-icon{width:16px;height:16px;fill:currentColor;flex:0 0 auto}
   .live-icon{width:15px;height:15px;flex:0 0 auto;fill:currentColor}
   /* Kafka's mark is solid black — flip it white so it doesn't vanish on the dark theme */
@@ -309,10 +316,9 @@
       <div class="rule"></div>
       <h2>Coursework that stuck</h2>
       <div class="chips">
-        <span class="chip">Algorithms</span><span class="chip">Data Structures</span><span class="chip">Operating Systems</span>
-        <span class="chip">Computer Networks</span><span class="chip">Computer &amp; Network Security</span><span class="chip">Database Systems</span>
-        <span class="chip">Software Engineering</span><span class="chip">Machine Learning</span><span class="chip">Artificial Intelligence</span>
-        <span class="chip">Mobile App Development</span>
+        <span class="chip">Computer &amp; Network Security</span><span class="chip">Artificial Intelligence</span><span class="chip">Computer Networks</span><span class="chip">Algorithms</span>
+        <span class="chip">Mobile App Development</span><span class="chip">Software Engineering</span><span class="chip">Database Systems</span><span class="chip">Operating Systems</span>
+        <span class="chip">Data Structures</span><span class="chip">Machine Learning</span>
       </div>
     </div>
 
@@ -410,8 +416,17 @@
       <p>MQTT is the messaging protocol half the IoT world runs on, and it leaks more than people assume. Working in a pair, we picked apart the protocol's weaknesses and designed three schemes to close them, covering confidentiality, authentication, authorisation, integrity and user privacy.</p>
       <p>We then implemented all three across the server and client modules: ephemeral Diffie-Hellman for key exchange, authenticated encryption with AES, HMAC signatures and salting.</p>
       <div class="chips">
-        <span class="chip">Python</span><span class="chip">MQTT</span><span class="chip">Diffie-Hellman</span>
-        <span class="chip">X.509</span><span class="chip">AES</span><span class="chip">HMAC</span><span class="chip">Topic hashing</span>
+        <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/python/python-original.svg" width="18" height="18" loading="lazy" alt="">Python</span>
+        <span class="chip"><img class="mono" src="https://cdn.jsdelivr.net/npm/simple-icons@16.33.0/icons/mqtt.svg" width="18" height="18" loading="lazy" alt="">MQTT</span>
+        <span class="chip">Eclipse Paho</span>
+        <span class="chip">aMQTT</span>
+        <span class="chip">AES-256</span>
+        <span class="chip">HMAC</span>
+        <span class="chip">Diffie-Hellman</span>
+        <span class="chip">RSA</span>
+        <span class="chip">X.509</span>
+        <span class="chip">Choice tokens</span>
+        <span class="chip">Topic hashing</span>
       </div>
       <div class="doc-links">
         <a href="files/mqtt-report.pdf" target="_blank" rel="noopener">
@@ -433,9 +448,16 @@
       <div class="panel-head"><h1>Side projects</h1></div>
         <div class="project">
         <h3>Wingmark</h3>
-        <p class="meta">Java · Spring Boot · Swift · iOS · Cloudflare R2 · MongoDB</p>
+        <div class="chips">
+          <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/java/java-original.svg" width="18" height="18" loading="lazy" alt="">Java</span>
+          <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/spring/spring-original.svg" width="18" height="18" loading="lazy" alt="">Spring Boot</span>
+          <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/swift/swift-original.svg" width="18" height="18" loading="lazy" alt="">Swift</span>
+          <span class="chip"><img class="mono" src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/apple/apple-original.svg" width="18" height="18" loading="lazy" alt="">iOS</span>
+          <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/cloudflare/cloudflare-original.svg" width="18" height="18" loading="lazy" alt="">Cloudflare R2</span>
+          <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/mongodb/mongodb-original.svg" width="18" height="18" loading="lazy" alt="">MongoDB</span>
+        </div>
         <p>Now on the App Store! A personal bird-logging iOS app. Log a sighting with photo, species, life stage, gender, location and notes, browse past logs on a map, look species up in a guide with photos and live call/song recordings, and earn badges along the way.</p>
-        <p class="store-badge-row"><a class="store-badge" href="https://apps.apple.com/us/app/wingmark-birdwatching-diary/id6820532421" aria-label="Download Wingmark on the App Store"><svg viewBox="0 0 160 48" width="160" height="48" role="img" aria-hidden="true"><rect x=".5" y=".5" width="159" height="47" rx="9" fill="#000" stroke="#a6a6a6"/><g transform="translate(11 9) scale(1.25)" fill="#fff"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></g><text x="42" y="19" fill="#fff" font-family="-apple-system,'SF Pro Text',Helvetica,Arial,sans-serif" font-size="9.5">Download on the</text><text x="42" y="37" fill="#fff" font-family="-apple-system,'SF Pro Display',Helvetica,Arial,sans-serif" font-size="20" font-weight="600" letter-spacing="-.3">App Store</text></svg></a></p>
+        <p class="store-badge-row"><a class="store-badge" href="https://apps.apple.com/us/app/wingmark-birdwatching-diary/id6820532421" aria-label="Download Wingmark on the App Store"><svg viewBox="0 0 160 48" width="120" height="36" role="img" aria-hidden="true"><rect x=".5" y=".5" width="159" height="47" rx="9" fill="#000" stroke="#a6a6a6"/><g transform="translate(11 9) scale(1.25)" fill="#fff"><path d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"/></g><text x="42" y="19" fill="#fff" font-family="-apple-system,'SF Pro Text',Helvetica,Arial,sans-serif" font-size="9.5">Download on the</text><text x="42" y="37" fill="#fff" font-family="-apple-system,'SF Pro Display',Helvetica,Arial,sans-serif" font-size="20" font-weight="600" letter-spacing="-.3">App Store</text></svg></a></p>
         <div class="doc-links tight">
           <a href="https://wingmarkapp.com" target="_blank" rel="noopener"><svg class="live-icon"><use href="#live-mark"/></svg>wingmarkapp.com</a>
           <a href="https://github.com/bilgesucakir/wingmark-ios" target="_blank" rel="noopener"><svg class="gh-icon"><use href="#gh-mark"/></svg>iOS app</a>
@@ -445,13 +467,23 @@
         </div>
         <div class="project">
         <h3>What We'll Watch Tonight</h3>
-        <p class="meta">Java · Spring Boot · Vue · Jsoup · TMDB API</p>
+        <div class="chips">
+          <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/java/java-original.svg" width="18" height="18" loading="lazy" alt="">Java</span>
+          <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/spring/spring-original.svg" width="18" height="18" loading="lazy" alt="">Spring Boot</span>
+          <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/vuejs/vuejs-original.svg" width="18" height="18" loading="lazy" alt="">Vue.js</span>
+          <span class="chip"><img class="mono" src="https://cdn.jsdelivr.net/npm/simple-icons@16.33.0/icons/themoviedatabase.svg" width="18" height="18" loading="lazy" alt="">TMDB API</span>
+        </div>
         <p>Compares 2-4 people's Letterboxd watchlists and returns the films everyone already wants to see, linking straight back to each film's page.</p>
         <div class="doc-links tight"><a href="https://whatwewillwatchtonight.com" target="_blank" rel="noopener"><svg class="live-icon"><use href="#live-mark"/></svg>whatwewillwatchtonight.com</a><a href="https://github.com/bilgesucakir/what-we-will-watch-tonight" target="_blank" rel="noopener"><svg class="gh-icon"><use href="#gh-mark"/></svg>Code on GitHub</a></div>
         </div>
         <div class="project">
         <h3>stitch-grapher</h3>
-        <p class="meta">Java · Spring Boot · Treejs · Cytoscape</p>
+        <div class="chips">
+          <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/java/java-original.svg" width="18" height="18" loading="lazy" alt="">Java</span>
+          <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/spring/spring-original.svg" width="18" height="18" loading="lazy" alt="">Spring Boot</span>
+          <span class="chip"><img class="mono" src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/threejs/threejs-original.svg" width="18" height="18" loading="lazy" alt="">Three.js</span>
+          <span class="chip"><img class="mono" src="https://cdn.jsdelivr.net/npm/simple-icons@16.33.0/icons/cytoscapedotjs.svg" width="18" height="18" loading="lazy" alt="">Cytoscape</span>
+        </div>
         <p>Parses text crochet patterns (repeats, increases, decreases, magic rings) into a stitch connectivity graph, then lays it out as a 2D or 3D visualization.</p>
         <div class="doc-links tight"><a href="https://stitch-grapher.onrender.com" target="_blank" rel="noopener"><svg class="live-icon"><use href="#live-mark"/></svg>stitch-grapher.onrender.com</a><a href="https://github.com/bilgesucakir/stitch-grapher" target="_blank" rel="noopener"><svg class="gh-icon"><use href="#gh-mark"/></svg>Code on GitHub</a></div>
         </div>
@@ -474,6 +506,7 @@
       <div class="chips">
         <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/spring/spring-original.svg" width="18" height="18" loading="lazy" alt="">Spring Boot</span>
         <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/quarkus/quarkus-original.svg" width="18" height="18" loading="lazy" alt="">Quarkus</span>
+        <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/hibernate/hibernate-original.svg" width="18" height="18" loading="lazy" alt="">Hibernate / JPA</span>
         <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/dot-net/dot-net-original.svg" width="18" height="18" loading="lazy" alt="">.NET</span>
         <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/vuejs/vuejs-original.svg" width="18" height="18" loading="lazy" alt="">Vue.js</span>
         <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/nodejs/nodejs-original.svg" width="18" height="18" loading="lazy" alt="">Node.js</span>
@@ -488,13 +521,14 @@
       <h2>Tooling</h2>
       <div class="chips">
         <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/maven/maven-original.svg" width="18" height="18" loading="lazy" alt="">Maven</span>
-        <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/docker/docker-original.svg" width="18" height="18" loading="lazy" alt="">Docker</span>
         <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/kubernetes/kubernetes-original.svg" width="18" height="18" loading="lazy" alt="">Kubernetes</span>
-        <span class="chip"><img class="mono" src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/apachekafka/apachekafka-original.svg" width="18" height="18" loading="lazy" alt="">Kafka</span>
-        <span class="chip"><img class="mono" src="https://cdn.jsdelivr.net/npm/simple-icons@16.33.0/icons/opensearch.svg" width="18" height="18" loading="lazy" alt="">OpenSearch</span>
         <span class="chip"><img class="mono" src="https://cdn.jsdelivr.net/npm/simple-icons@16.33.0/icons/redhatopenshift.svg" width="18" height="18" loading="lazy" alt="">OpenShift</span>
-        <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/jenkins/jenkins-original.svg" width="18" height="18" loading="lazy" alt="">Jenkins</span>
+        <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/elasticsearch/elasticsearch-original.svg" width="18" height="18" loading="lazy" alt="">Elasticsearch</span>
+        <span class="chip"><img class="mono" src="https://cdn.jsdelivr.net/npm/simple-icons@16.33.0/icons/opensearch.svg" width="18" height="18" loading="lazy" alt="">OpenSearch</span>
         <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/sonarqube/sonarqube-original.svg" width="18" height="18" loading="lazy" alt="">SonarQube</span>
+        <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/docker/docker-original.svg" width="18" height="18" loading="lazy" alt="">Docker</span>
+        <span class="chip"><img class="mono" src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/apachekafka/apachekafka-original.svg" width="18" height="18" loading="lazy" alt="">Kafka</span>
+        <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/jenkins/jenkins-original.svg" width="18" height="18" loading="lazy" alt="">Jenkins</span>
         <span class="chip"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/grafana/grafana-original.svg" width="18" height="18" loading="lazy" alt="">Grafana</span>
       </div>
     </div>
